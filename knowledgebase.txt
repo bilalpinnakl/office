@@ -1,0 +1,24 @@
+## CATEGORY: FAST FOOD
+1. Beef Burger - Rs 450
+2. Chicken Burger - Rs 420
+
+## CATEGORY: BBQ
+1. Chicken Tikka - Rs 550
+2. Beef Boti - Rs 650
+
+## CATEGORY: PIZZA
+1. Chicken Fajita Pizza - Rs 1200
+2. Veg Pizza - Rs 950
+
+## CATEGORY: FRIES
+1. French Fries - Rs 250
+
+## CATEGORY: DESSERT
+1. Chocolate Lava Cake - Rs 400
+
+## CATEGORY: COMBO DEALS
+1. Burger + Fries + Drink - Rs 699
+
+## CATEGORY: ADDONS
+1. Extra Cheese - Rs 80
+2. Coke - Rs 120
